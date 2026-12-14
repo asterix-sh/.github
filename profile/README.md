@@ -1,6 +1,6 @@
-# Asterix Audio
+# Asterix
+We are a indie Software Development group formed by a small group of friends located all through out the world.
 
-An independent audio software studio, made by a small group of friends spread across the world.
-This is where our code lives, and where we share the parts worth sharing.
+<contact@asterix.sh>
 
-Find the plugins at [asterix.sh](https://asterix.sh) · [support@asterix.sh](mailto:support@asterix.sh)
+Check out our website: [asterix.sh](https://asterix.sh/)
